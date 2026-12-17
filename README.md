@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:0d1117,55:3b0a0a,100:8b0000&text=Azrael&fontColor=ffffff&fontSize=68&fontAlignY=42&desc=security%20%C2%B7%20automation%20%C2%B7%20hardware&descAlignY=66&descSize=18&animation=fadeIn" alt="Azrael: security, automation, hardware" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=E5484D&center=true&vCenter=true&width=640&height=40&lines=Named+after+the+angel+of+death.;In+practice+I+only+kill+manual+processes;and+weak+passwords." alt="Named after the angel of death. In practice I only kill manual processes and weak passwords.">
+  <img src="assets/header.svg" alt="Azrael: security, automation, hardware" width="100%">
 </p>
 
 <p align="center">
