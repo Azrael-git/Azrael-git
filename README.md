@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" alt="Azrael: security, automation, hardware" width="100%">
+  <img src="assets/header.jpg" alt="Azrael: security, automation, hardware" width="100%">
 </p>
 
 <p align="center">
