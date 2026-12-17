@@ -66,7 +66,7 @@ sleeps:    occasionally
 **Infrastructure**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,git,github,gitlab,cloudflare,netlify,vercel" alt="Linux, Ubuntu, Bash, Docker, Git, GitHub, GitLab, Cloudflare, Netlify, Vercel">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,bash,docker,git,github,gitlab,aws,gcp,cloudflare,netlify,vercel" alt="Linux, Ubuntu, Bash, Docker, Git, GitHub, GitLab, AWS, Google Cloud, Cloudflare, Netlify, Vercel">
 </p>
 
 **Code**
@@ -79,12 +79,6 @@ sleeps:    occasionally
 
 <p>
   <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,figma" alt="Arduino and ESP32, Raspberry Pi, Figma">
-</p>
-
-**Learning now**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp" alt="AWS, Google Cloud">
 </p>
 
 ## 🕯️ Why this profile looks quiet
