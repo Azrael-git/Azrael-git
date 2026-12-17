@@ -75,6 +75,14 @@ sleeps:    occasionally
   <img src="https://skillicons.dev/icons?i=py,js,ts,nodejs,vue,nuxtjs,nextjs,tailwind,firebase" alt="Python, JavaScript, TypeScript, Node.js, Vue, Nuxt, Next.js, Tailwind CSS, Firebase">
 </p>
 
+**AI**
+
+<p>
+  <img src="https://unpkg.com/@lobehub/icons-static-avatar@latest/avatars/openai.webp" alt="ChatGPT" width="48" height="48">
+  <img src="https://unpkg.com/@lobehub/icons-static-avatar@latest/avatars/claude.webp" alt="Claude" width="48" height="48">
+  <img src="https://unpkg.com/@lobehub/icons-static-avatar@latest/avatars/grok.webp" alt="Grok" width="48" height="48">
+</p>
+
 **Hardware and design**
 
 <p>
